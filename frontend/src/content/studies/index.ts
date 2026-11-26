@@ -15,11 +15,17 @@ import csBlackHolesCurvatureFormsCartan from './black-holes/4-cs-curvature-forms
 import csBlackHolesRiemannTensor from './black-holes/4.1-cs-riemann-tensor.md?raw';
 import csBlackHolesBianchiIdentity from './black-holes/4.2-cs-bianchi-identity.md?raw';
 import csBlackHolesRiemannianGeo from './black-holes/5-riemannian-geometry.md?raw';
+import csBlackHolesConsqChristoffel from './black-holes/5.1-consequence-christofell.md?raw';
+import csBlackHolesEinsteinWeyl from './black-holes/5.2-einstein-weyl.md?raw';
+import csBlackHolesEinsteinFieldEq from './black-holes/5.3-einstein_field_eq.md?raw';
+import csBlackHolesTetradFormalism from './black-holes/6-tetrad-fromalism.md?raw';
+import csBlackHolesTetradDirectionalDerivativeRicci from './black-holes/6.1-tetrad-directional-derivative-ricci.md?raw';
 
 import qftAttemptsAtRelativisticQm1 from './quantum-field-theory/1-attempts-at-relativistic-qm.md?raw';
 import qftKleinGordonDirac1_1 from './quantum-field-theory/1.1-klien-gordon-dirac.md?raw';
 import qftPauliAndDiracMatrices1_2 from './quantum-field-theory/1.2-pauli-and-dirac-matrices.md?raw';
 import qftTransitionToQft1_3 from './quantum-field-theory/1.3-transistion-to-qft.md?raw';
+import qftLorentzInvariance2 from './quantum-field-theory/2-lorentz-invariance.md?raw';
 
 import tensorRiemannianGeo1 from './tensor-riemannian-geometry/1-tensor-and-riemannian-geo.md?raw';
 import trgTensors2 from './tensor-riemannian-geometry/2-tensors.md?raw';
@@ -42,7 +48,7 @@ import qmAngularMomentum4_2 from './quantum-mechanics/4.2-angular-momentum.md?ra
 import qmSpin4_3 from './quantum-mechanics/4.3-spin.md?raw';
 import qmIdenticalParticles5 from './quantum-mechanics/5-identical-particles.md?raw';
 import qmSymmetriesConservation6 from './quantum-mechanics/6-symmetries-conservation.md?raw';
-
+import qmFeynmansPathIntegralFormulation7 from './quantum-mechanics/7-feynmans-path-integral-formulation.md?raw';
 
 import maxwellsEquation from './electromagnetism/maxwells-equations.md?raw';
 import electricFields from './electromagnetism/electric-fields.md?raw';
@@ -57,6 +63,8 @@ import dvcBasic from './differential-vector-calculus/dvc-basic.md?raw';
 import dgBasic from './differential-geometry/dg-basic.md?raw';
 import dgSurfaceCurves from './differential-geometry/dg-surface-curves.md?raw';
 import dgInvolutesExvolutes from './differential-geometry/dg-involutes-exvolutes.md?raw';
+
+import godelIncompleteness from './mathematical-logic/1-godels-incompleteness-theorem.md?raw';
 
 
 export const STUDY_NOTE_ASSET_BASES = {
@@ -80,10 +88,16 @@ export const STUDY_NOTES = {
   csBlackHolesRiemannTensor,
   csBlackHolesBianchiIdentity,
   csBlackHolesRiemannianGeo,
+  csBlackHolesConsqChristoffel,
+  csBlackHolesEinsteinWeyl,
+  csBlackHolesEinsteinFieldEq,
+  csBlackHolesTetradFormalism,
+  csBlackHolesTetradDirectionalDerivativeRicci,
   qftAttemptsAtRelativisticQm1,
   qftKleinGordonDirac1_1,
   qftPauliAndDiracMatrices1_2,
   qftTransitionToQft1_3,
+  qftLorentzInvariance2,
   tensorRiemannianGeo1,
   trgTensors2,
   trgCovariantDifferentiation3,
@@ -104,6 +118,7 @@ export const STUDY_NOTES = {
   qmSpin4_3,
   qmIdenticalParticles5,
   qmSymmetriesConservation6,
+  qmFeynmansPathIntegralFormulation7,
   electricFields,
   magneticFields,
   maxwellsEquation,
@@ -113,5 +128,6 @@ export const STUDY_NOTES = {
   dvcBasic,
   dgBasic,
   dgSurfaceCurves,
-  dgInvolutesExvolutes
+  dgInvolutesExvolutes,
+  godelIncompleteness
 } as const;

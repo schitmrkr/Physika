@@ -58,7 +58,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.gaugeGroupU1,
     createdAt: '2026-10-29T18:40:00.000Z',
     sortOrder: 2,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'gauge-field-and-geometry-3',
@@ -69,7 +69,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.gaugeFieldAndGeometry3,
     createdAt: '2026-10-29T18:40:00.000Z',
     sortOrder: 3,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'gauge-constructing-electromagnetism-3',
@@ -80,7 +80,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.gaugeElectromagnetism4,
     createdAt: '2026-10-29T18:40:00.000Z',
     sortOrder: 4,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'gauge-to-qed-5',
@@ -91,7 +91,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.gaugeToQed5,
     createdAt: '2026-10-29T18:40:00.000Z',
     sortOrder: 5,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'seed_bh_elemetary_dg',
@@ -102,6 +102,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.csBlackHolesElementaryDg,
     sortOrder: 1,
     createdAt: '2026-10-24T09:12:00.000Z',
+    favorite: true
   }),
   makeSeed({
     id: 'seed_bh_tangent_cotangent',
@@ -204,6 +205,57 @@ export const SEED_STUDIES: Study[] = [
     createdAt: '2026-10-24T09:12:00.000Z',
   }),
   makeSeed({
+    id: 'seed_bh_consq_christoffel',
+    title: `5.1 Consequences of the Christoffel Connection (CS)`,
+    subjectId: 'black-holes',
+    chapter: 'Elementary Differential Geometry',
+    tags: ['christoffel', 'connection'],
+    content: STUDY_NOTES.csBlackHolesConsqChristoffel,
+    sortOrder: 13,
+    createdAt: '2026-10-24T09:12:00.000Z',
+  }),
+  makeSeed({
+    id: 'seed_bh_einstein_weyl_tensor',
+    title: `5.2 Einstein And Weyl Tensors (CS)`,
+    subjectId: 'black-holes',
+    chapter: 'Elementary Differential Geometry',
+    tags: ['einstein', 'weyl', 'tensor'],
+    content: STUDY_NOTES.csBlackHolesEinsteinWeyl,
+    sortOrder: 14,
+    createdAt: '2026-10-24T09:12:00.000Z',
+  }),
+  makeSeed({
+    id: 'seed_bh_einstein_field_equation',
+    title: `5.3 Einstein Field Equations (CS)`,
+    subjectId: 'black-holes',
+    chapter: 'Elementary Differential Geometry',
+    tags: ['einstein', 'field', 'equation'],
+    content: STUDY_NOTES.csBlackHolesEinsteinFieldEq,
+    sortOrder: 15,
+    createdAt: '2026-10-24T09:12:00.000Z',
+  }),
+  makeSeed({
+    id: 'seed_bh_tetrad_formalism',
+    title: `6. Tetrad Formalism (CS)`,
+    subjectId: 'black-holes',
+    chapter: 'Elementary Differential Geometry',
+    tags: ['tetrad', 'formalism'],
+    content: STUDY_NOTES.csBlackHolesTetradFormalism,
+    sortOrder: 16,
+    createdAt: '2026-10-24T09:12:00.000Z',
+    favorite: true
+  }),
+  makeSeed({
+    id: 'seed_bh_tetrad_directional_derivatives_ricci_rotation',
+    title: `6.1 Directional Derivatives and Ricci Rotation Coefficient (Tetrad) (CS)`,
+    subjectId: 'black-holes',
+    chapter: 'Elementary Differential Geometry',
+    tags: ['tetrad', 'formalism'],
+    content: STUDY_NOTES.csBlackHolesTetradDirectionalDerivativeRicci,
+    sortOrder: 17,
+    createdAt: '2026-10-24T09:12:00.000Z',
+  }),
+  makeSeed({
     id: 'qft-attempts-at-relativistic-qm-1',
     title: '1. Klein–Gordon',
     subjectId: 'quantum-field-theory',
@@ -212,7 +264,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.qftAttemptsAtRelativisticQm1,
     createdAt: '2026-10-20T16:05:00.000Z',
     sortOrder: 1,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'qft-klien-gordon-dirac-qm-1-1',
@@ -223,7 +275,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.qftKleinGordonDirac1_1,
     createdAt: '2026-10-20T16:05:00.000Z',
     sortOrder: 2,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'qft-pauli-and-dirac-1-2',
@@ -234,7 +286,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.qftPauliAndDiracMatrices1_2,
     createdAt: '2026-10-20T16:05:00.000Z',
     sortOrder: 3,
-    favorite: true,
+    favorite: false,
   }),
   makeSeed({
     id: 'qft-transistion-to-qft-1-3',
@@ -245,6 +297,17 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.qftTransitionToQft1_3,
     createdAt: '2026-10-20T16:05:00.000Z',
     sortOrder: 3,
+    favorite: false,
+  }),
+  makeSeed({
+    id: 'qft-lorentz-invariance-2',
+    title: '2. Lorentz Invariance',
+    subjectId: 'quantum-field-theory',
+    chapter: 'Lorentz Invariance',
+    tags: ['lorentz', 'invariance'],
+    content: STUDY_NOTES.qftLorentzInvariance2,
+    createdAt: '2026-10-20T16:05:00.000Z',
+    sortOrder: 4,
     favorite: true,
   }),
   makeSeed({
@@ -256,6 +319,7 @@ export const SEED_STUDIES: Study[] = [
     content: STUDY_NOTES.tensorRiemannianGeo1,
     sortOrder: 1,
     createdAt: '2026-10-16T11:25:00.000Z',
+    favorite: true
   }),
   makeSeed({
     id: 'seed_trg_tensors',
@@ -314,8 +378,9 @@ export const SEED_STUDIES: Study[] = [
     chapter: 'General Relativity',
     tags: ['general', 'relativity', 'einstein', 'field', 'equations'],
     content: STUDY_NOTES.trgEinsteinFieldEquations7,
-    sortOrder: 6,
+    sortOrder: 7,
     createdAt: '2026-10-16T11:25:00.000Z',
+    favorite: true
   }),
   makeSeed({
     id: 'seed_schrodinger_plane_wave',
@@ -449,6 +514,17 @@ export const SEED_STUDIES: Study[] = [
     createdAt: '2026-10-09T20:18:00.000Z',
   }),
   makeSeed({
+    id: 'seed_qm_feynman_path_integral',
+    title: `7. Feynman's Path Integral`,
+    subjectId: 'quantum-mechanics',
+    chapter: 'Feynmans Path Integral Formulation',
+    tags: ['feynman', 'path', 'integral', 'formulation'],
+    content: STUDY_NOTES.qmFeynmansPathIntegralFormulation7,
+    sortOrder: 13,
+    createdAt: '2026-10-09T20:18:00.000Z',
+    favorite: true
+  }),
+  makeSeed({
     id: 'seed_em_electric_fields',
     title: `Electric Fields`,
     subjectId: 'electromagnetism',
@@ -543,5 +619,16 @@ export const SEED_STUDIES: Study[] = [
     tags: ['differential', 'geometry', 'calculus', 'leibniz'],
     content: STUDY_NOTES.dgInvolutesExvolutes,
     createdAt: '2026-09-30T13:48:00.000Z',
+  }),
+  makeSeed({
+    id: 'seed-godel-incompleteness-1',
+    title: '1. Gödel’s Incompleteness Theorems',
+    subjectId: 'mathematical-logic',
+    chapter: 'First incompleteness theorem',
+    tags: ['godel', 'incompleteness', 'provability', 'arithmetic', 'hilbert'],
+    content: STUDY_NOTES.godelIncompleteness,
+    sortOrder: 1,
+    createdAt: '2026-11-23T09:00:00.000Z',
+    favorite: true,
   }),
 ];
