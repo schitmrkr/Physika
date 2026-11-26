@@ -263,7 +263,7 @@ If $T$ can prove $G$, then there must exist a valid proof of $G$.
 Therefore:
 
 $$
-T \vdash \text{Prov}_T(\ulcorner G \urcorner)
+T \vdash G \leftrightarrow \text{Prov}_T(\ulcorner G \urcorner)
 $$
 
 But from the definition of the Gödel sentence:
@@ -272,23 +272,7 @@ $$
 T \vdash G \leftrightarrow \neg \text{Prov}_T(\ulcorner G \urcorner)
 $$
 
-Since we assumed:
-
-$$
-T \vdash G
-$$
-
-We now have both:
-
-$$
-T \vdash  \text{Prov}_T(\ulcorner G \urcorner)
-$$
-
-and
-
-$$
-T \vdash \neg \text{Prov}_T(\ulcorner G \urcorner)
-$$
+We now have both. 
 
 This is a contradiction.
 

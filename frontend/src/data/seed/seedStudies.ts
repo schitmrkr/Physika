@@ -622,12 +622,11 @@ export const SEED_STUDIES: Study[] = [
   }),
   makeSeed({
     id: 'seed-godel-incompleteness-1',
-    title: '1. Gödel’s Incompleteness Theorems',
+    title: 'Gödel’s Incompleteness Theorems',
     subjectId: 'mathematical-logic',
     chapter: 'First incompleteness theorem',
     tags: ['godel', 'incompleteness', 'provability', 'arithmetic', 'hilbert'],
     content: STUDY_NOTES.godelIncompleteness,
-    sortOrder: 1,
     createdAt: '2026-11-23T09:00:00.000Z',
     favorite: true,
   }),
