@@ -1,8 +1,10 @@
 import gaugeSymmetry1 from './gauge-theory/1-symmetry.md?raw';
 import gaugeGroupU1 from './gauge-theory/2-group-u1.md?raw';
 import gaugeFieldAndGeometry3 from './gauge-theory/3-gauge-field-and-geometry.md?raw';
-import gaugeElectromagnetism4 from './gauge-theory/4-constructing-electromagnetism.md?raw';
-import gaugeToQed5 from './gauge-theory/5-gauge-to-qed.md?raw';
+import gaugeEulerLagrangeField4 from './gauge-theory/4-euler-lagrange-for-field.md?raw';
+import gaugeElectromagnetism5 from './gauge-theory/5-constructing-electromagnetism.md?raw';
+import gaugeToQed6 from './gauge-theory/6-gauge-to-qed.md?raw';
+import gaugeNonAbelianTheory7 from './gauge-theory/7-non-abelian-gauge-theory.md?raw';
 
 import csBlackHolesElementaryDg from './black-holes/1-cs-elementary-differential-geometry.md?raw';
 import csBlackHolesTangentCotangent from './black-holes/1.1-cs-tangent-cotangent.md?raw';
@@ -26,6 +28,7 @@ import qftKleinGordonDirac1_1 from './quantum-field-theory/1.1-klien-gordon-dira
 import qftPauliAndDiracMatrices1_2 from './quantum-field-theory/1.2-pauli-and-dirac-matrices.md?raw';
 import qftTransitionToQft1_3 from './quantum-field-theory/1.3-transistion-to-qft.md?raw';
 import qftLorentzInvariance2 from './quantum-field-theory/2-lorentz-invariance.md?raw';
+import qftCanonicalQuantizationScalar3 from './quantum-field-theory/3-canonical-quantization-scalar.md?raw';
 
 import tensorRiemannianGeo1 from './tensor-riemannian-geometry/1-tensor-and-riemannian-geo.md?raw';
 import trgTensors2 from './tensor-riemannian-geometry/2-tensors.md?raw';
@@ -75,8 +78,10 @@ export const STUDY_NOTES = {
   gaugeSymmetry1,
   gaugeGroupU1,
   gaugeFieldAndGeometry3,
-  gaugeElectromagnetism4,
-  gaugeToQed5,
+  gaugeEulerLagrangeField4,
+  gaugeElectromagnetism5,
+  gaugeToQed6,
+  gaugeNonAbelianTheory7,
   csBlackHolesElementaryDg,
   csBlackHolesTangentCotangent,
   csBlackHolesCalculusOfForms,
@@ -98,6 +103,7 @@ export const STUDY_NOTES = {
   qftPauliAndDiracMatrices1_2,
   qftTransitionToQft1_3,
   qftLorentzInvariance2,
+  qftCanonicalQuantizationScalar3,
   tensorRiemannianGeo1,
   trgTensors2,
   trgCovariantDifferentiation3,

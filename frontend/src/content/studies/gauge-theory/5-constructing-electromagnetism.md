@@ -81,7 +81,7 @@ measures the failure of covariant differentiation to commute. For our $U(1)$ the
 This is the gauge-theoretic analogue of curvature in differential geometry.
 
 
-### Prove that the field strength is gauge invariant
+### Gauge Invariance Of Field Strength
 
 Recall
 
@@ -117,7 +117,7 @@ This has a clear interpretation:
 - The curvature $F_{\mu\nu}$ does not change.
 - Gauge-related potentials therefore encode the same local electromagnetic field.
 
-### From an antisymmetric tensor to electromagnetism
+### From Antisymmetric Tensor To Electromagnetism
 
 The field strength $F_{\mu\nu}$ is a rank-two antisymmetric tensor:
 
@@ -306,14 +306,14 @@ $$
 
 The electric and magnetic fields are not two unrelated additions to the theory. They are different components of one spacetime tensor.
 
-### Maxwell's equations from the field strength
+### Maxwell's Equations From Action
 
 We can now see how gauge theory becomes a physical theory. Maxwell's equations arise in two complementary ways:
 
 1. From the definition of $F_{\mu\nu}$, we obtain the homogeneous Maxwell equations.
 2. From a gauge-invariant action, we derive the inhomogeneous Maxwell equations.
 
-**The homogeneous equations: a geometric identity**
+**The homogeneous equations**
 
 $$
 F_{\mu \nu} = \partial_\mu A_\nu - \partial_\nu A_\mu 
@@ -327,7 +327,41 @@ $$
 
 This identity is also called the Bianchi identity.
 
-In three-dimensional vector notation, it gives
+We start with:
+
+$$
+\mathcal{L} = - \frac{1}{4} F_{\mu \nu} F^{\mu \nu}
+$$
+
+The field Euler–Lagrange equation is
+
+$$
+\frac{\partial \mathcal{L}}{\partial A_\nu} - \partial_\mu \left( \frac{\partial \mathcal{L}}{\partial (\partial_\mu A_\nu)} \right) = 0
+$$
+
+Since the Lagrangian has no explicit dependence on $A_\nu$,
+
+$$
+\frac{\partial \mathcal{L}}{\partial A_\nu} = 0
+$$
+
+So, we have
+
+$$
+\frac{\partial \mathcal{L}}{\partial (\partial_\mu A_\nu)} = - F^{\mu \nu}
+$$
+
+Therefore,
+
+$$
+- \partial_\mu (- F^{\mu \nu}) = 0
+$$
+
+$$
+\partial_\mu (F^{\mu \nu}) = 0
+$$
+
+These are the source-free Maxwell equations:
 
 $$
 \nabla \cdot \mathbf{B} = 0
@@ -343,16 +377,7 @@ These are the two homogeneous Maxwell equations.
 
 
 
-**The inhomogeneous equations: dynamics from an action**
-
-To determine how the electromagnetic field responds to electric charge and current, we need an equation of motion.
-Choose the electromagnetic Lagrangian density
-
-$$
-\boxed{\mathcal L_{\mathrm{EM}}=-\frac14F_{\mu\nu}F^{\mu\nu}}
-$$
-
-The factor $-1/4$ is conventional for our metric signature and normalization. The factor $1/4$ compensates for the double counting of antisymmetric index pairs.
+**The inhomogeneous equations**
 
 To include an external four-current $j^\nu$, take
 
@@ -360,43 +385,29 @@ $$
 \mathcal L_{\mathrm{EM}}=-\frac14F_{\mu\nu}F^{\mu\nu} - j^\mu A_\mu
 $$
 
-We now vary the action with respect to $A_\nu$.
+The explicit dependence on $A_\nu$ is now
 
 $$
-\delta F_{\mu \nu} = \partial_\mu \delta A_\nu - \partial_\nu \delta A_\mu 
+\frac{\partial \mathcal{L}}{\partial A_\nu} = - j^\nu
+$$
+
+The derivative-dependent part remains unchanged:
+
+$$
+\frac{\partial \mathcal{L}}{\partial (\partial_\mu A_\nu)} = - F^{\mu \nu}
+$$
+
+Substitute into the Euler–Lagrange equation:
+
+$$
+- j^\nu - \partial_\mu (-F^{\mu \nu}) = 0
 $$
 
 $$
-\delta \mathcal L_{\mathrm{EM}} = - \frac{1}{2} F^{\mu \nu} \delta F_{\mu \nu}
+\partial_\mu (F^{\mu \nu}) = j^\nu
 $$
 
-Using antisymmetry, the two contributions combine:
-
-$$
-\delta \mathcal L_{\mathrm{EM}} = - F^{\mu \nu} \partial_\mu \delta A_\nu
-$$
-
-Including the source term,
-
-$$
-\delta S = \int d^4x \space [-F^{\mu \nu} \partial_\mu \delta A_\nu - j^\nu \delta A_\nu]
-$$
-
-Integrate the first term by parts and discard the boundary term, assuming the variations vanish appropriately at the boundary:
-
-$$
-\delta S = \int d^4x \space [\partial_\mu F^{\mu \nu} - j^\nu] \delta A_\nu
-$$
-
-The variation $\delta A_\nu$ is arbitrary. Stationarity of the action therefore requires
-
-$$
-\partial_\mu F^{\mu \nu} = j^\nu
-$$
-
-This is the covariant form of the inhomogeneous Maxwell equations in our conventions.
-
-In three-dimensional notation, it gives
+This gives the inhomogeneous Maxwell equations:
 
 $$
 \nabla \cdot \mathbf{E} = \rho
@@ -409,3 +420,92 @@ $$
 $$
 
 We have now recovered all four Maxwell equations.
+
+
+### Appendix
+
+Prove:
+
+$$
+\frac{\partial \mathcal{L}}{\partial (\partial_\mu A_\nu)} = - F^{\mu \nu}
+$$
+
+We start with
+
+$$
+\mathcal{L} = - \frac{1}{4} F_{\alpha \beta} F^{\alpha \beta}
+$$
+
+where,
+
+$$
+F_{\alpha \beta} = \partial_\alpha A_\beta - \partial_\beta A_\alpha
+$$
+
+Using the product rule,
+
+$$
+\frac{\partial(F_{\alpha\beta}F^{\alpha\beta})}{\partial(\partial_\mu A_\nu)}
+=
+\frac{\partial F_{\alpha\beta}}{\partial(\partial_\mu A_\nu)}F^{\alpha\beta}
++
+F_{\alpha\beta}\frac{\partial F^{\alpha\beta}}{\partial(\partial_\mu A_\nu)}
+$$
+
+The two terms are equal after raising and lowering indices, so
+
+$$
+\frac{\partial(F_{\alpha\beta}F^{\alpha\beta})}{\partial(\partial_\mu A_\nu)}
+=2F^{\alpha\beta}\frac{\partial F_{\alpha\beta}}{\partial(\partial_\mu A_\nu)}
+$$
+
+Therefore,
+
+$$
+\frac{\partial\mathcal L}{\partial(\partial_\mu A_\nu)}
+=-\frac12F^{\alpha\beta}\frac{\partial F_{\alpha\beta}}{\partial(\partial_\mu A_\nu)}
+$$
+
+Recall:
+
+$$
+F_{\alpha\beta}=\partial_\alpha A_\beta-\partial_\beta A_\alpha
+$$
+
+Differentiate with respect to $\partial_\mu A_\nu$, we use kronecker's delta:
+
+$$
+\frac{\partial (\partial_\alpha A_\beta)}{\partial (\partial_\mu A_\nu)} = \delta^\mu_\alpha \delta^\nu_\beta
+$$
+
+and similarly,
+
+$$
+\frac{\partial (\partial_\beta A_\alpha)}{\partial (\partial_\mu A_\nu)} = \delta^\mu_\beta \delta^\nu_\alpha
+$$
+
+Thus,
+
+$$
+\frac{\partial F_{\alpha\beta}}{\partial(\partial_\mu A_\nu)}
+=\delta_\alpha^\mu\delta_\beta^\nu-\delta_\beta^\mu\delta_\alpha^\nu
+$$
+
+This results in 
+
+$$
+\frac{\partial\mathcal L}{\partial(\partial_\mu A_\nu)}
+=-\frac12F^{\alpha\beta}
+\left(\delta_\alpha^\mu\delta_\beta^\nu-\delta_\beta^\mu\delta_\alpha^\nu\right)
+$$
+
+$$
+= -\frac12 (F^{\mu\nu} - F^{\nu\mu})
+$$
+
+Since $F^{\mu \nu}$ is antisymmetric,
+
+$$
+\frac{\partial\mathcal L}{\partial(\partial_\mu A_\nu)} = - F^{\mu \nu}
+$$
+

@@ -299,7 +299,8 @@ $$
 SO^+(1,3)
 $$
 
-**Symmetries in quantum mechanics**
+
+### Symmetries in quantum mechanics
 
 In quantum mechanics, a symmetry transformation is represented by an operator acting on states. For a Lorentz transformation $\Lambda$, write this operator as
 
@@ -619,7 +620,7 @@ $$
 If $H$ is time independent, then 
 
 $$
-\psi(t) \rangle = e^{-iHt/\hbar} | \psi(0) \rangle
+| \psi(t) \rangle = e^{-iHt/\hbar} | \psi(0) \rangle
 $$
 
 So the operator 
@@ -630,7 +631,7 @@ $$
 
 is the time-evolution operator.
 
-n the Schrödinger picture, operators such as $\phi(\mathbf x)$ are usually time-independent. Suppose we want the expectation value of $\phi$:
+In the Schrödinger picture, operators such as $\phi(\mathbf x)$ are usually time-independent. Suppose we want the expectation value of $\phi$:
 
 $$
 \langle \phi \rangle_t = \langle \psi(t) | \phi(\mathbf{x}) | \psi(t) \rangle
